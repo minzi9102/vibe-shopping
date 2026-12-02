@@ -1,0 +1,7 @@
+interface:
+  display_name: "Vibe Shopping"
+  short_description: "淘宝/天猫选品调研、SKU 核价与图文参数核查"
+  default_prompt: "Use $vibe-shopping to research products on Taobao or Tmall, verify selectable SKU prices and specs, and inspect detail images."
+
+policy:
+  allow_implicit_invocation: true
